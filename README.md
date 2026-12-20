@@ -2,16 +2,27 @@
 
 <br />
 
+<img src="assets/section-numbers.svg?v=4" alt="Numbers" width="100%" />
+
+<img src="assets/numbers.svg?v=4" alt="Live counts of downloads, stars, repositories and followers." width="100%" />
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=CyberSecPwnerrr&show_icons=true&hide_rank=true&hide_border=false&card_width=420&bg_color=000000&title_color=FFFFFF&text_color=9A9A9A&icon_color=FFFFFF&border_color=242424" alt="GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CyberSecPwnerrr&layout=compact&langs_count=8&bg_color=000000&title_color=FFFFFF&text_color=9A9A9A&border_color=242424" alt="Top languages" height="165" />
+</p>
+
 <img src="assets/section-projects.svg?v=4" alt="Projects" width="100%" />
 
 <p align="center">
   <a href="https://github.com/CyberSecPwnerrr/LyricScreen"><img src="assets/poster-lyricscreen.svg?v=4" alt="LyricScreen: live synced lyrics on your desktop, with themes, widgets and a floating karaoke overlay." width="49%" /></a>
   <a href="https://github.com/CyberSecPwnerrr/DuckyESP"><img src="assets/poster-duckyesp.svg?v=4" alt="DuckyESP: keystroke automation for the ESP32-S3, controlled from Android." width="49%" /></a>
 </p>
+
 <p align="center">
   <a href="https://github.com/CyberSecPwnerrr/AniClient"><img src="assets/poster-aniclient.svg?v=4" alt="AniClient: a good-looking AniWorld client for your PC." width="49%" /></a>
   <a href="https://github.com/CyberSecPwnerrr/VocalTranslate"><img src="assets/poster-vocaltranslate.svg?v=4" alt="VocalTranslate: talk in your language and they hear theirs." width="49%" /></a>
 </p>
+
 <p align="center">
   <a href="https://github.com/CyberSecPwnerrr/SearchAnything"><img src="assets/poster-searchanything.svg?v=4" alt="SearchAnything: a fast file searcher written in Rust, with filters, themes, animations and plugins." width="100%" /></a>
 </p>
@@ -41,15 +52,6 @@
 <img src="assets/section-tools.svg?v=4" alt="Tools" width="100%" />
 
 <img src="assets/tools.svg?v=4" alt="Languages: Python, Kotlin, Rust, JavaScript, C++, PowerShell, HTML and CSS. Apps and hardware: PyQt6, WebView2, Jetpack Compose, ESP32-S3, TinyUSB, NimBLE, Whisper, CTranslate2 and Windows. How I work: Git, GitHub Actions, Cargo, PyInstaller, Inno Setup, Gradle, PlatformIO and AI assistants." width="100%" />
-
-<img src="assets/section-numbers.svg?v=4" alt="Numbers" width="100%" />
-
-<img src="assets/numbers.svg?v=4" alt="Live counts of downloads, stars, repositories and followers." width="100%" />
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=CyberSecPwnerrr&show_icons=true&hide_rank=true&hide_border=false&card_width=420&bg_color=000000&title_color=FFFFFF&text_color=9A9A9A&icon_color=FFFFFF&border_color=242424" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CyberSecPwnerrr&layout=compact&langs_count=8&bg_color=000000&title_color=FFFFFF&text_color=9A9A9A&border_color=242424" alt="Top languages" height="165" />
-</p>
 
 <img src="assets/card-ai.svg?v=4" alt="Yes, I use Claude, but only for helping me." width="100%" />
 
