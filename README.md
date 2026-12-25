@@ -2,25 +2,13 @@
 
 <br />
 
-## About
-
-Small hobby developer in Germany. Building desktop apps, Android tools, automation projects, and hardware experiments.
+**Small hobby developer in Germany.** Building desktop applications, Android tools, automation projects, and hardware experiments.
 
 **Languages:** Python, Kotlin, Rust, JavaScript, C++, PowerShell, HTML, CSS.
 
 **GitHub:** [Repositories](https://github.com/CyberSecPwnerrr?tab=repositories) · [Followers](https://github.com/CyberSecPwnerrr?tab=followers) · [Activity](https://github.com/CyberSecPwnerrr)
 
-**Project stars:** Live counts from GitHub.
-
-| Project | Stars |
-|---|---|
-| [LyricScreen](https://github.com/CyberSecPwnerrr/LyricScreen) | ![Stars](https://img.shields.io/github/stars/CyberSecPwnerrr/LyricScreen?style=flat-square) |
-| [DuckyESP](https://github.com/CyberSecPwnerrr/DuckyESP) | ![Stars](https://img.shields.io/github/stars/CyberSecPwnerrr/DuckyESP?style=flat-square) |
-| [AniClient](https://github.com/CyberSecPwnerrr/AniClient) | ![Stars](https://img.shields.io/github/stars/CyberSecPwnerrr/AniClient?style=flat-square) |
-| [VocalTranslate](https://github.com/CyberSecPwnerrr/VocalTranslate) | ![Stars](https://img.shields.io/github/stars/CyberSecPwnerrr/VocalTranslate?style=flat-square) |
-| [SearchAnything](https://github.com/CyberSecPwnerrr/SearchAnything) | ![Stars](https://img.shields.io/github/stars/CyberSecPwnerrr/SearchAnything?style=flat-square) |
-
-<br />
+## Projects
 
 <img src="assets/section-projects.svg?v=4" alt="Projects" width="100%" />
 
@@ -37,6 +25,25 @@ Small hobby developer in Germany. Building desktop apps, Android tools, automati
 <p align="center">
   <a href="https://github.com/CyberSecPwnerrr/SearchAnything"><img src="assets/poster-searchanything.svg?v=4" alt="SearchAnything: a fast file searcher written in Rust, with filters, themes, animations and plugins." width="100%" /></a>
 </p>
+
+## All Repositories
+
+Live star counts, automatically refreshed by GitHub Actions.
+
+<!-- PROJECT_STARS_START -->
+
+| Repository | Stars |
+|---|---:|
+| [LyricScreen](https://github.com/CyberSecPwnerrr/LyricScreen) | 7 |
+| [DuckyESP](https://github.com/CyberSecPwnerrr/DuckyESP) | 4 |
+| [AniClient](https://github.com/CyberSecPwnerrr/AniClient) | 2 |
+| [SearchAnything](https://github.com/CyberSecPwnerrr/SearchAnything) | 1 |
+| [VocalTranslate](https://github.com/CyberSecPwnerrr/VocalTranslate) | 1 |
+| [flipper-audio-radio-player](https://github.com/CyberSecPwnerrr/flipper-audio-radio-player) | 0 |
+| [Projector-TV-OK-Flipper-Zero-FAP](https://github.com/CyberSecPwnerrr/Projector-TV-OK-Flipper-Zero-FAP) | 0 |
+| [Some-Stuff](https://github.com/CyberSecPwnerrr/Some-Stuff) | 0 |
+
+<!-- PROJECT_STARS_END -->
 
 <img src="assets/section-downloads.svg?v=4" alt="Downloads" width="100%" />
 
