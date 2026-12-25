@@ -1,15 +1,26 @@
-<img src="assets/header.svg?v=4" alt="CyberSecPwnerrr. Small Hobby Developer In Germany. Almost Employed ;(" width="100%" />
+ <img src="assets/header.svg?v=4" alt="CyberSecPwnerrr. Small Hobby Developer In Germany. Almost Employed ;(" width="100%" />
 
 <br />
 
-<img src="assets/section-numbers.svg?v=4" alt="Numbers" width="100%" />
+## About
 
-<img src="assets/numbers.svg?v=4" alt="Live counts of downloads, stars, repositories and followers." width="100%" />
+Small hobby developer in Germany. Building desktop apps, Android tools, automation projects, and hardware experiments.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=CyberSecPwnerrr&show_icons=true&hide_rank=true&hide_border=false&card_width=420&bg_color=000000&title_color=FFFFFF&text_color=9A9A9A&icon_color=FFFFFF&border_color=242424" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CyberSecPwnerrr&layout=compact&langs_count=8&bg_color=000000&title_color=FFFFFF&text_color=9A9A9A&border_color=242424" alt="Top languages" height="165" />
-</p>
+**Languages:** Python, Kotlin, Rust, JavaScript, C++, PowerShell, HTML, CSS.
+
+**GitHub:** [Repositories](https://github.com/CyberSecPwnerrr?tab=repositories) · [Followers](https://github.com/CyberSecPwnerrr?tab=followers) · [Activity](https://github.com/CyberSecPwnerrr)
+
+**Project stars:** Live counts from GitHub.
+
+| Project | Stars |
+|---|---|
+| [LyricScreen](https://github.com/CyberSecPwnerrr/LyricScreen) | ![Stars](https://img.shields.io/github/stars/CyberSecPwnerrr/LyricScreen?style=flat-square) |
+| [DuckyESP](https://github.com/CyberSecPwnerrr/DuckyESP) | ![Stars](https://img.shields.io/github/stars/CyberSecPwnerrr/DuckyESP?style=flat-square) |
+| [AniClient](https://github.com/CyberSecPwnerrr/AniClient) | ![Stars](https://img.shields.io/github/stars/CyberSecPwnerrr/AniClient?style=flat-square) |
+| [VocalTranslate](https://github.com/CyberSecPwnerrr/VocalTranslate) | ![Stars](https://img.shields.io/github/stars/CyberSecPwnerrr/VocalTranslate?style=flat-square) |
+| [SearchAnything](https://github.com/CyberSecPwnerrr/SearchAnything) | ![Stars](https://img.shields.io/github/stars/CyberSecPwnerrr/SearchAnything?style=flat-square) |
+
+<br />
 
 <img src="assets/section-projects.svg?v=4" alt="Projects" width="100%" />
 
